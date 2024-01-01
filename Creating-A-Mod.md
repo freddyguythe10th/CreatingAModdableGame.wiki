@@ -3,7 +3,7 @@ To create a mod, you need to start by having .NET 7.0 installed. Then, you want 
 (Your class and namespace can be called whatever you want.)
 
 Next, you want to add a dependency to the modding tools for the program. On the right of your code, you should see a solution explorer. Right click the "Dependencies" box and select "Add Project Reference."
-[[Dependancies.png]]
+[[Dependencies.png]]
 Click Browse on the bottom right corner:
 [[Page.png]]
 This will show a file explorer. Go to where the game is installed and select the file called "ModdingToolsBase.dll". Click Add, then click OK.

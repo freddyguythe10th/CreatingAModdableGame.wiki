@@ -31,7 +31,7 @@ namespace ModTest1
 }
 ```
 This will print in the console:
-![[Console.png]]
+[[Console.png]]
 
 The next method that's built-in is called ```OnSetupRound()```. This method is ran on ALL the mods, even if it has not been selected for this round! I highly recommend NOT putting any ModLogger statements in here, as it will clog up the console.
 

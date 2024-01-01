@@ -1,0 +1,1 @@
+Welcome to the Creating A Moddable Game wiki!

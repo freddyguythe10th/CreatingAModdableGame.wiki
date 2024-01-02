@@ -3,6 +3,7 @@ Built-in methods allows your mod to understand what the heck is going on in the 
 The first one we will go over is called ```OnModLoaded()```. Modify your code to look like this:
 ```csharp
 using ModdingToolsBase;
+[assembly: ModdingToolsBase.ModInfo("Name")]
 namespace ModTest1
 {
     public class Mod : ModdingTool
@@ -15,17 +16,17 @@ namespace ModTest1
 }
 ```
 When your mod is loaded, the method is ran. We can add
-```ModLogger.LogMessage("My Mod is loaded!");``` to log text when the mod is loaded into the console. We can also set the name of our mod using ```ModInfo.ModName = "MyMod";```. Our code should look like this:
+```ModLogger.LogMessage("My Mod is loaded!");``` to log text when the mod is loaded into the console. Our code should look like this:
 ```csharp
 using ModdingToolsBase;
+[assembly: ModdingToolsBase.ModInfo("Name")]
 namespace ModTest1
 {
     public class Mod : ModdingTool
     {
         public override void OnModLoaded()
         {
-            ModInfo.ModName = "MyMod";
-            ModLogger.LogMessage("My Mod is loaded!");
+            ModLogger.LogMessage($"{thisModsInfo.ModName} is loaded!");
         }
     }
 }

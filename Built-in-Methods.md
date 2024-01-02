@@ -42,14 +42,14 @@ Next, we have `OnRoundStart()`. This runs when the round is started.
 If we add all of this, our code should look something like this:
 ```csharp
 using ModdingToolsBase;
+[assembly: ModdingToolsBase.ModInfo("Name")]
 namespace ModTest1
 {
     public class Mod : ModdingTool
     {
         public override void OnModLoaded()
         {
-            ModInfo.ModName = "MyMod";
-            ModLogger.LogMessage("My Mod is loaded!");
+            ModLogger.LogMessage($"{thisModsInfo.ModName} is loaded!");
         }
         public override void OnSetupRound()
         {
@@ -94,14 +94,14 @@ Finally, when all the rounds have ended, the game will run `OnGameEnded(TotalGam
 A completed agent that always chooses to cooperate may look like this:
 ```csharp
 using ModdingToolsBase;
+[assembly: ModdingToolsBase.ModInfo("Name")]
 namespace ModTest1
 {
     public class Mod : ModdingTool
     {
         public override void OnModLoaded()
         {
-            ModInfo.ModName = "MyMod";
-            ModLogger.LogMessage("My Mod is loaded!");
+            ModLogger.LogMessage($"{thisModsInfo.ModName} is loaded!");
         }
         public override void OnSetupRound()
         {

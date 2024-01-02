@@ -10,8 +10,8 @@ This will show a file explorer. Go to where the game is installed and select the
 
 Now, add  ```using ModdingToolsBase``` to the top of your code. Then, make the class in your script to be derive from ```ModdingTool```. Also, create an assembly tag similar to the one shown below with your mods name under where it says "Name". Your code should look like this:
 ```csharp
-[assembly: ModdingToolsBase.ModInfo("Name")]
 using ModdingToolsBase;
+[assembly: ModdingToolsBase.ModInfo("Name")]
 namespace ModTest1
 {
     public class Mod : ModdingTool
